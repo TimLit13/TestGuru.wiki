@@ -1,1 +1,1 @@
-![ER](https://github.com/TimLit13/TestGuru/blob/main/storage/ER%20TestGuru.png?raw=true)
+![ER](https://github.com/TimLit13/TestGuru/blob/main/app/assets/images/ER%20TestGuru.png)
